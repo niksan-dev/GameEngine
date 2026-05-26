@@ -1,0 +1,27 @@
+{
+  "configurations": [
+    {
+      "name": "Win32",
+      "compilerPath": "C:/msys64/ucrt64/bin/g++.exe",
+      "includePath": [
+        "${workspaceFolder}/**",
+        "${workspaceFolder}/Core",
+        "${workspaceFolder}/Platform",
+        "${workspaceFolder}/Graphics",
+        "C:/msys64/ucrt64/include",
+        "C:/msys64/ucrt64/include/SDL2",
+        "C:/msys64/ucrt64/include/GL",
+        "C:/msys64/ucrt64/include/glm"
+      ],
+      "defines": [
+        "_DEBUG",
+        "UNICODE",
+        "_UNICODE"
+      ],
+      "cStandard": "c17",
+      "cppStandard": "c++20",
+      "intelliSenseMode": "windows-gcc-x64"
+    }
+  ],
+  "version": 4
+}
